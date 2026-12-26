@@ -1,5 +1,6 @@
 # IKEA-Data-Analytics-Project
 Performed RFM (Recency, Frequency, Monetary) Analysis on the IKEA dataset using Python for EDA and data cleaning, SQL Server for data querying and RFM calculations, and Power BI for interactive dashboards and customer segmentation to derive actionable business insights.
+<<<<<<< HEAD
 
 
 # IKEA Customer Segmentation | RFM Analysis
@@ -20,3 +21,5 @@ This project focuses on performing **RFM (Recency, Frequency, Monetary) Analysis
 
 ### Key Takeaway
 The project demonstrates an end-to-end data analytics workflow, integrating Python, SQL Server, and Power BI to transform raw transactional data into meaningful customer segmentation insights that can support data-driven business decisions.
+=======
+>>>>>>> f9ca46a7b17a54e357afeb44ca52cc4854201436
